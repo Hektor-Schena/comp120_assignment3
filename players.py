@@ -12,6 +12,9 @@ class Player(ABC):
     def get_score(self):
         return self.__score
 
+    def reset_score(self):
+        self.__score = 0
+
     @abstractmethod
     def chose_move(self, game_state, move=None):
         pass
