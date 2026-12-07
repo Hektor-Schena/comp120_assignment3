@@ -83,5 +83,5 @@ Joshua Pavusthy: Worked on the README documentation and added finishing touches,
 
 Hektor Schena: Designed the OOP class architecture and handled the integration between classes and the game logic.
 
-Future Improvements
+### Future Improvements
 Improve the bot's decision-making strategy instead of selecting squares randomly.
