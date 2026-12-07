@@ -75,3 +75,13 @@ implement the chose_move() method differently.
 ### Abstraction
 The Player class uses ABC and @abstractmethod
 to define the required chose_move() method.
+
+### Individual Group Contributions
+Anthony Lue: Developed the core game loop, event handling, and user interface controls.
+
+Joshua Pavusthy: Worked on the README documentation and added finishing touches, including colour differentiation, turn indicators, highlighting winning squares, a Reset Scores button, and a total rounds played counter.
+
+Hektor Schena: Designed the OOP class architecture and handled the integration between classes and the game logic.
+
+Future Improvements
+Improve the bot's decision-making strategy instead of selecting squares randomly.
